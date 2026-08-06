@@ -1,7 +1,7 @@
-# Requirements LLM Refiner
+# LLM Classification Service
 
-Serviço de classificação de requisitos de software com LLM — construído para
-ser **testável, reprodutível e barato de rodar**.
+Serviço de classificação com LLM — construído para ser **testável,
+reprodutível e com custo medido**.
 
 > Status: Semana 1 de 4 — núcleo tipado e CI verde. Adaptadores reais,
 > cache e gate de regressão de métrica entram nas semanas 2–4.
